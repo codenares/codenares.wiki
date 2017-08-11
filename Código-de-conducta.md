@@ -14,6 +14,7 @@ El código, que tiene que servir de guía y referencia, será el siguiente:
 * No se obligará a tomar la palabra, ni a realizar acciones opuestas a su forma de pensar o de sentirse cómoda dentro de la comunidad.
 * La participación activa o pasiva en las actividades del grupo son opcionales y no conllevan obligación.
 * Cualquier persona que decida tomar la palabra, podrá hacerlo siempre que sea respetando las opiniones de los demás y cumpliendo con el resto de puntos de este código de conducta.
+* El menosprecio, el fomento de situaciones en las que se intente ridiculizar o la vejación hacia una o un participante de la comunidad, no serán toleradas.
 
 ## Importante 
 
