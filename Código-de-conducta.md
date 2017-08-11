@@ -2,7 +2,7 @@
 
 Codenares es una comunidad de desarrolladoras y desarrolladores del Corredor del Henares y alrededores sin ánimo de lucro. La finalidad de Codenares es la compartición de conocimientos y experiencias que sufrimos en nuestro día a día.
 
-La comunidad intenta favorecer la comunicación y los debates constructivos en un ambiente solidario, respetable y diverso. Para poder ser permanecer a la comunidad Codenares es necesario cumplir este código de conducta código de conducta.
+La comunidad intenta favorecer la comunicación y los debates constructivos en un ambiente solidario, respetable y diverso. Para poder pertenecer a la comunidad Codenares es necesario cumplir este código de conducta.
 
 El código de conducta es aplicable a cualquier canal oficial de la comunidad. A día de hoy los canales oficiales son Twitter, Meetup y Slack. Si siendo miembro de la comunidad, estás sufriendo algún tipo de acto que no cumpla con los valores de solidaridad, respeto e igualdad, ponte en contacto con los coordinadores del grupo. 
 
