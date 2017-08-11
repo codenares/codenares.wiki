@@ -24,12 +24,14 @@ El código, que tiene que servir de guía y referencia, será el siguiente:
 
 ## Reportar
 
-En caso de sentir que uno de los puntos anteriores no ha sido respetado (ya sea hacia tu persona o hacia la de uno de tus compañeros y compañeras) repórtalo con la menor brevedad posible a los coordinadores de la comunidad.  El consejo creado en Codenares para este tipo de decisiones (organizadores + coorganizadores provinciales), será el encargado de decidir si el reporte y los argumentos justifican la expulsión de la persona denunciada.
+En caso de sentir que uno de los puntos anteriores no ha sido respetado (ya sea hacia tu persona o hacia la de uno de tus compañeros y compañeras) repórtalo con la menor brevedad posible a los coordinadores de la comunidad.  
 
-Recuerda que tú anonimato estará asegurado a la hora de reportar este tipo de conductas y no serás enjuiciado por los argumentos que expongas a los coordinadores.
+El consejo creado en Codenares para este tipo de decisiones (organizadores + coorganizadores provinciales), será el encargado de decidir si el reporte y los argumentos justifican la expulsión de la persona denunciada.
+
+Recuerda que **tú anonimato estará asegurado** a la hora de reportar este tipo de conductas y no serás enjuiciado por los argumentos que expongas a los coordinadores.
 
 ## Consecuencias
 
-El incumplimiento de uno de los puntos anteriores por parte de alguno o alguna de los miembros, supondrá la explicación previa de los coordinadores del punto incumplido y la expulsión inmediata de los canales oficiales de la comunidad. 
+El incumplimiento de uno de los puntos anteriores por parte de alguno o alguna de los miembros, supondrá la explicación previa por parte de los coordinadores de la infracción del punto incumplido y la expulsión inmediata de los canales oficiales de la comunidad. 
 
 Esta política se encuentra bajo la licencia Creative Commons Zero.
