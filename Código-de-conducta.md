@@ -29,7 +29,7 @@ En caso de sentir que uno de los puntos anteriores no ha sido respetado (ya sea 
 
 El consejo creado en Codenares para este tipo de decisiones (organizadores + coorganizadores provinciales), será el encargado de decidir si el reporte y los argumentos justifican la expulsión de la persona denunciada.
 
-Recuerda que **tú anonimato estará asegurado** a la hora de reportar este tipo de conductas y no serás enjuiciado ni enjuiciada por los argumentos que expongas a los coordinadores.
+Recuerda que **tu anonimato estará asegurado** a la hora de reportar este tipo de conductas y no serás enjuiciado ni enjuiciada por los argumentos que expongas a los coordinadores.
 
 ## Consecuencias
 
