@@ -15,7 +15,7 @@ El código, que tiene que servir de guía y referencia, será el siguiente:
 * La participación activa o pasiva en las actividades del grupo son opcionales y no conllevan obligación.
 * Cualquier persona que decida tomar la palabra, podrá hacerlo siempre que sea respetando las opiniones de los demás y cumpliendo con el resto de puntos de este código de conducta.
 * El menosprecio, el fomento de situaciones en las que se intente ridiculizar o la vejación hacia una o un participante de la comunidad, así como la intimidación deliberada, persecución o [stalking](https://www.muyinteresante.es/curiosidades/preguntas-respuestas/ique-es-el-stalking) (ya sea de forma online o física), no serán toleradas.
-* Las fotografías y grabaciones (tanto de audio como de vídeo) están limitadas al espacio público de la jornada. Se intentarán realizar fotografías o grabaciones que solo tenga que ver las charlas y el grupo. Si alguno o alguna de los miembros se sintiese incómodo con el tratamiento de las fotos y grabaciones que se están haciendo, se dejarían de realizar.
+* Las fotografías y grabaciones (tanto de audio como de vídeo) están limitadas al espacio público de la jornada. Se intentarán realizar fotografías o grabaciones que solo tengan que ver con las charlas y/o con el grupo. Si alguno o alguna de los miembros de la comunidad se sintiese incómodo con el tratamiento de las fotos y grabaciones que se están haciendo, se dejarían de realizar.
  
 ## A tener en cuenta 
 
