@@ -46,4 +46,6 @@ Las medidas que se tomarán por una infracción dependerán del contexto. Pueden
 * Aviso por infracción y petición de disculpa hacia la comunidad. 
 * Aviso por infracción leve.
 
+
+![Creative Commons](http://mirrors.creativecommons.org/presskit/logos/cc.logo.large.png)
 Esta política se encuentra bajo la licencia Creative Commons Zero.
