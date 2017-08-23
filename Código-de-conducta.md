@@ -36,7 +36,7 @@ El consejo creado en Codenares para este tipo de decisiones (organizadores + coo
 Si el consejo ha decidido que se ha cometido una infracción, se actuará de la siguiente manera por parte de los organizadores:
 * Exposición de los hechos al miembro infractor de forma privada.
 * Explicación de las medidas a tomar al miembro infractor.
-* Explicación dela situación a la comunidad.
+* Explicación de la situación a la comunidad.
 
 ## Medidas 
 
